@@ -1,0 +1,4 @@
+Number of log entries for sat-001:3
+Number of log entries for sat-002:3
+Number of ERROR  events:there was only 1
+Number of WARN events: there was only 1

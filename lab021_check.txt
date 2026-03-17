@@ -1,0 +1,25 @@
+Project structure:
+orion-system/
+config/
+logs/
+scripts/
+reports/
+List of Created lof files:
+• sat-001.log
+• sat-002.log
+Data inside the log files:
+2026-03-01 12:00:01 INFO "Telemetry link established"
+2026-03-01 12:00:05 WARN "Temperature above threshold"
+2026-03-01 12:00:10 ERROR "Communication timeout"
+Results of the counting tasks:3 log report
+1 ERROR event
+1 WARN event
+Verified file permission:Both log files have same permission
+-rw-rw-r--
+-rw-rw-r--
+Used commands:
+ls -R
+ls -l logs
+grep ERROR logs/sat-001.log
+grep WARN logs/sat-002.log
+wc -l logs/sat-001.log
